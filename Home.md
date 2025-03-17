@@ -86,24 +86,5 @@
 
 ---
 
-## 🔥 Para o futuro: Ponteiros e Alocação Dinâmica
-
-Quando você estudar **ponteiros** em C/C++, verá conceitos como:
-✅ **Ponteiros Simples**  
-✅ **Ponteiros para Ponteiros**  
-✅ **Ponteiros para Função**  
-✅ **Ponteiros para Estruturas (Structs)**  
-✅ **Alocação Dinâmica (malloc, calloc, free)**  
-
-Isso ajudará muito quando for implementar **listas encadeadas, árvores e grafos** em C/C++.
-
----
-
-## 🔹 O que estudar primeiro depois do que já viu?
-📌 **Se você já viu ArrayList, LinkedList e Dicionários**, um bom próximo passo seria:
-   - **Filas e Pilhas**
-   - **Árvores Binárias**
-   - **Tabelas Hash**
-
-Essas são algumas das estruturas fundamentais que você verá no curso de **Estruturas de Dados**. 🚀
+ 
 
